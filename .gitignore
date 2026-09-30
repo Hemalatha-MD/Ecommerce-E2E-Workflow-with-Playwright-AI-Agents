@@ -9,8 +9,6 @@ playwright/.cache/
 playwright/.auth/
 
 # Secrets and local environment
-.env
-.env.*
 !.env.example
 *.pem
 *.key
@@ -19,3 +17,4 @@ playwright/.auth/
 .DS_Store
 Thumbs.db
 *.log
+config.bat
